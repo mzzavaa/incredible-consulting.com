@@ -48,7 +48,7 @@ network:
     - "Linda meets engineers, community organisers and people who work at the big technology vendors all year: on stage, at community days, and at the meetups in Vienna."
     - "This community starts from those relationships. When a problem needs someone special, there is usually a person to ask, and a real conversation to start from."
   link_url: "https://incredible-consulting.org/talks/"
-  link_text: "See every event and talk"
+  link_text: "See the events and talks"
   stats:
     - { value: "23", label: "events with a talk, workshop or session by Linda, 2022 to 2026" }
     - { value: "13", label: "countries those events took place in" }

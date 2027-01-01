@@ -98,7 +98,7 @@ of the funding advisory board of netidee, which supports open source projects in
 Austria.
 
 Linda usually finds out whether something works by building it. Some of that ends up
-on stage, sometimes together with juggling balls: all talks and slides are on
+on stage, sometimes together with juggling balls: talks and slides are on
 [incredible-consulting.org](https://incredible-consulting.org/talks/), and so is
 [the three-step method](https://incredible-consulting.org/method/three-workshop-method/).
 
