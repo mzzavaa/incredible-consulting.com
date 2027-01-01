@@ -40,7 +40,7 @@ disableKinds = ['taxonomy', 'term']
     ]
 
 [params]
-  description  = "A community of independent technology consultants who share what they learn and work together. By invitation only."
+  description  = "A new community for independent technology consultants who want to share what they learn and work together. By invitation only."
   tagline      = "Community · Freelance consultants · Partners"
   # The short call. Used by the contact shortcode on /join/.
   booking      = "https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/"

@@ -5,7 +5,7 @@ weight: 10
 draft: false
 image: "img/mood/armillary.webp"
 eyebrow: "About"
-headline_2: "People, not a company."
+headline_2: "People who build things."
 aliases:
   - "/faq/"
   - "/faq/delivery-and-scope/"

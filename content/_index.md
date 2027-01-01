@@ -1,6 +1,6 @@
 ---
 title: "Incredible Consulting"
-description: "A community of independent technology consultants who share what they learn and work together. By invitation only."
+description: "A new community for independent technology consultants who want to share what they learn and work together. By invitation only."
 weight: 0
 draft: false
 social_image: "img/mood/mechanism.webp"
@@ -11,10 +11,10 @@ hero:
   line_2: "who to call."
   line_2_italic: false
   lede: >
-    Some problems are too big for one person. Incredible Consulting brings together
-    independent technology consultants who share what they learn, and who work
-    together when a problem needs more than one of them. Independent by choice,
-    connected by invitation.
+    Some problems are too big for one person. Incredible Consulting is a new
+    community for independent technology consultants who want to share what they
+    learn, and work together when a problem needs more than one of them. Independent
+    by choice, connected by invitation.
   # Subject sits on the right, which is where the hero scrim is clear.
   image: "img/mood/mechanism.webp"
 
