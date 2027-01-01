@@ -1,60 +1,45 @@
 {{ define "main" }}
 {{- $h := .Params.hero -}}
 
-{{/* 1. Hero. Two-line gold headline over the CSS atmosphere. */}}
 {{ partial "hero.html" (dict
      "ctx" . "eyebrow" $h.eyebrow "line1" $h.line_1 "line2" $h.line_2
      "italic" $h.line_2_italic "lede" $h.lede "image" $h.image) }}
 
-{{/* 2. Guild row. The four service pillars, extended to the full set. */}}
-{{ partial "guild-row.html" (dict "items" hugo.Data.guilds "variant" "row") }}
-
-{{/* 3. Philosophy plus the comparison table. */}}
+{{/* 1. What this is, and what it is not. */}}
 <section class="section">
   <div class="container">
     <div class="split">
-      <h2>{{ .Params.philosophy.line_1 }}
-        <span class="display__line-2 display__line-2--italic">{{ .Params.philosophy.line_2 }}</span>
+      <h2>{{ .Params.intro.line_1 }}
+        <span class="display__line-2 display__line-2--italic">{{ .Params.intro.line_2 }}</span>
       </h2>
-      {{ partial "comparison-table.html" (dict "data" hugo.Data.comparison "ctx" .) }}
+      <div class="prose">
+        {{ range .Params.intro.paragraphs }}<p>{{ . }}</p>{{ end }}
+      </div>
     </div>
   </div>
 </section>
 
-{{/* 4. Proof band. Each metric traceable to a named engagement. */}}
-<section class="section--sm">
-  <div class="container">
-    {{ partial "stat-band.html" (dict "items" hugo.Data.results "show_source" true) }}
-  </div>
-</section>
-
-{{/* 5. Selected case studies. Outcome before technology. */}}
-<section class="section">
+{{/* 2. The three parts of the community. */}}
+<section class="section section--raised section--ruled">
   <div class="container">
     {{ partial "section-header.html" (dict
-         "eyebrow" "Selected case studies" "line1" "The result,"
-         "line2" "before the technology." "italic" true
-         "link_url" "/case-studies/" "link_text" "View all cases") }}
-    <div class="card-grid card-grid--wide">
-      {{ range first 2 (where .Site.RegularPages "Section" "case-studies") }}
-        {{ partial "case-study-card.html" (dict "page" .) }}
+         "eyebrow" "The community" "line1" "Meet, be found,"
+         "line2" "work together." "italic" true
+         "link_url" "/about/" "link_text" "About the community") }}
+    <div class="card-grid">
+      {{ range .Params.ways }}
+      <a class="card" href="{{ .link }}">
+        <div class="card__body">
+          <span class="card__title">{{ .title }}</span>
+          <p class="meta">{{ .text }}</p>
+        </div>
+      </a>
       {{ end }}
     </div>
   </div>
 </section>
 
-{{/* 6. The delivery method in four steps. */}}
-<section class="section section--raised section--ruled">
-  <div class="container">
-    {{ partial "section-header.html" (dict
-         "eyebrow" "How it works" "line1" "From challenge"
-         "line2" "to impact." "link_url" "/method/" "link_text" "Our method") }}
-    {{ partial "process-steps.html" (dict "items" hugo.Data.process) }}
-  </div>
-</section>
-
-{{/* 7. The founder band. A named face before the closing ask, because the
-      whole promise of this site is that one identified person runs the work.
+{{/* 3. Who started it. A named face before the closing ask.
       Renders only while `founder` exists in content/_index.md. */}}
 {{ with .Params.founder }}
 <section class="section">
@@ -65,7 +50,8 @@
              "src"   .image
              "ratio" (.image_ratio | default "hero")
              "alt"   .image_alt
-             "note"  "Documentary photograph of the named lead") }}
+             "note"  "Documentary photograph of the founder") }}
+        {{ with .image_credit }}<p class="caption" style="margin-top:.75rem">{{ . }}</p>{{ end }}
       </div>
       <div>
         {{ with .eyebrow }}<span class="eyebrow">{{ . }}</span>{{ end }}
@@ -84,31 +70,58 @@
 </section>
 {{ end }}
 
-{{/* 8. Testimonial. Renders only when a real, attributable quote exists in
-      data/testimonials.yaml. Never hardcode one here. */}}
-{{ with hugo.Data.testimonials }}
-{{ $t := index . 0 }}
-<section class="section">
-  <div class="container container--narrow">
-    {{ partial "testimonial.html" (dict "text" $t.text "cite" $t.cite) }}
-  </div>
-</section>
-{{ end }}
-
-{{/* 9. Logo wall. Renders only when client marks have written permission and
-      have been added to `logos` in content/_index.md. */}}
-{{ with .Params.logos }}
-<section class="section--sm">
+{{/* 3b. The network, as facts with a source. */}}
+{{ with .Params.network }}
+<section class="section section--ruled" id="network">
   <div class="container">
-    <span class="eyebrow eyebrow--center">Trusted by innovative organisations</span>
-    {{ partial "logo-wall.html" (dict "items" .) }}
+    <div class="split">
+      <div>
+        <span class="eyebrow">{{ .eyebrow }}</span>
+        <h2>{{ .line_1 }}
+          <span class="display__line-2 display__line-2--italic">{{ .line_2 }}</span>
+        </h2>
+      </div>
+      <div class="prose">
+        {{ range .paragraphs }}<p>{{ . }}</p>{{ end }}
+        <p><a href="{{ .link_url }}" rel="external">{{ .link_text }}</a></p>
+      </div>
+    </div>
+    <div style="margin-top:3rem">{{ partial "stat-band.html" (dict "items" .stats "show_source" false) }}</div>
   </div>
 </section>
 {{ end }}
 
-{{/* 10. Closing invitation. */}}
+{{/* 4. What people here have built, collected from every consultant's page. */}}
+{{ $built := slice }}
+{{ range where .Site.RegularPages "Section" "consultants" }}
+  {{ $name := .Title }}
+  {{ range .Params.built }}{{ $built = $built | append (merge . (dict "by" (printf "Built by %s" $name))) }}{{ end }}
+{{ end }}
+{{ with $built }}
+<section class="section section--raised section--ruled">
+  <div class="container">
+    {{ with $.Params.built }}{{ partial "section-header.html" (dict
+         "eyebrow" .eyebrow "line1" .line_1 "line2" .line_2 "italic" true "aside" .aside) }}{{ end }}
+    {{ partial "built.html" . }}
+  </div>
+</section>
+{{ end }}
+
+{{/* 5. The shared methods, on the open site. */}}
+{{ with .Params.methods }}
+<section class="section">
+  <div class="container">
+    {{ partial "section-header.html" (dict
+         "eyebrow" .eyebrow "line1" .line_1 "line2" .line_2 "italic" true
+         "aside" .aside "link_url" .link_url "link_text" .link_text) }}
+    {{ partial "built.html" .items }}
+  </div>
+</section>
+{{ end }}
+
+{{/* 6. Closing invitation. */}}
 {{ partial "cta-band.html" (dict "ctx" .
-     "line1" "The right expertise."
-     "line2" "Assembled for your challenge."
-     "aside" "Tell us what you are trying to achieve. We will tell you who should work on it, or that we are not the right people.") }}
+     "line1" "Curious?"
+     "line2" "So are we."
+     "aside" "By invitation only. Write to Linda or book a short call if you want to know more.") }}
 {{ end }}

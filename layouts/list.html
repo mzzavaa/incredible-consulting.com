@@ -1,0 +1,69 @@
+{{- /*
+  list.html  ·  section pages of the community site.
+
+  Replaces the theme's version for two reasons: a section with no child pages
+  is a normal page here, not an unfinished one, and /partners/
+  lists entries from data/<listing>.yaml instead of child pages.
+*/ -}}
+{{ define "main" }}
+
+{{ partial "hero.html" (dict
+     "eyebrow" .Params.eyebrow
+     "line1"   .Title
+     "line2"   .Params.headline_2
+     "italic"  true
+     "lede"    (.Params.lede | default .Description)
+     "image"   .Params.image
+     "plain"   true
+     "ctx"     .) }}
+
+<section class="section">
+  <div class="container">
+    {{ partial "breadcrumb.html" . }}
+    {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+
+    {{ with .Params.listing }}
+    <div style="margin-top:1.5rem">
+      {{ with index hugo.Data . }}
+      <div class="card-grid{{ if le (len .) 2 }} card-grid--wide{{ end }}">
+        {{ range . }}
+        <a class="card" href="{{ .url }}" rel="external">
+          <div class="card__body">
+            <span class="card__title">{{ .name }}</span>
+            <p class="meta">{{ .text }}</p>
+            {{ with .meta }}<span class="chip chip--bare">{{ . }}</span>{{ end }}
+          </div>
+        </a>
+        {{ end }}
+      </div>
+      {{ else }}
+      <div class="empty">
+        <p class="empty__title">{{ $.Params.listing_empty }}</p>
+        <p class="meta">{{ $.Params.listing_empty_text }}</p>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+
+    {{ with .RegularPages }}
+    <div class="card-grid{{ if le (len .) 2 }} card-grid--wide{{ end }}" style="margin-top:2.5rem">
+      {{ range . }}
+      <a class="card" href="{{ .RelPermalink }}">
+        <div class="card__body">
+          <span class="card__title">{{ .Title }}</span>
+          {{ with .Description }}<p class="meta">{{ . }}</p>{{ end }}
+          {{ with .Params.jurisdiction }}<span class="chip chip--bare">{{ . }}</span>{{ end }}
+        </div>
+      </a>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+{{ partial "cta-band.html" (dict
+     "ctx"   .
+     "line1" hugo.Data.site.cta_line_1
+     "line2" hugo.Data.site.cta_line_2) }}
+
+{{ end }}

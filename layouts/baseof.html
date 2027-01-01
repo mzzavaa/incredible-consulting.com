@@ -1,0 +1,20 @@
+{{- /* The theme's baseof.html plus css/site.css and analytics.html in the head. Nothing else differs. */ -}}
+<!doctype html>
+<html lang="{{ .Site.Language.Locale | default "en-us" }}">
+<head>
+  {{ partial "head.html" . }}
+  {{ with resources.Get "css/site.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
+  {{ partial "analytics.html" . }}
+</head>
+<body class="{{ if .IsHome }}is-home{{ end }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {{ partial "nav.html" . }}
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  {{ with resources.Get "js/nav.js" | minify | fingerprint }}
+  <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+  {{ end }}
+</body>
+</html>

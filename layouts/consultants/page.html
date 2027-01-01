@@ -1,7 +1,7 @@
 {{/*
-  team/page.html  ·  the person profile.
+  consultants/page.html  ·  the person profile.
 
-  Overrides the theme's prose archetype for /team/ only. A person page needs a
+  Overrides the theme's prose archetype for /consultants/ only. A person page needs a
   face, a short factual column, and a stat band before the prose, which the
   generic archetype deliberately does not carry.
 
@@ -10,9 +10,11 @@
     role, location, languages, availability
     credentials[], focus[], guilds[]
     stats[]  { value, label }  rendered through stat-band.html
+    website, linkedin, email   how to reach the person, at least one of them
+    built[]   { title, question, text, url }  things the person has built
+    offers[]  { title, text, url }  the person's own offers, maintained by hand
 
-  A page with no portrait (the associate network, for example) falls back to a
-  single prose column rather than rendering an empty image slot.
+  A page with no portrait shows the facts in a single column.
 */}}
 {{ define "main" }}
 
@@ -30,8 +32,8 @@
 
     {{ partial "breadcrumb.html" . }}
 
-    {{ with .Params.portrait }}
-    <div class="split">
+    <div{{ if .Params.portrait }} class="split"{{ end }}>
+      {{ with .Params.portrait }}
       <div>
         {{ partial "image-slot.html" (dict
              "src"     .
@@ -39,38 +41,38 @@
              "alt"     (or $.Params.portrait_alt $.Title)
              "loading" "eager") }}
       </div>
+      {{ end }}
       <div>
         {{ with $.Params.role }}<span class="eyebrow">{{ . }}</span>{{ end }}
 
         {{ with $.Params.focus }}
-        <h4>Delivers</h4>
+        <h2 class="fact">Works on</h2>
         <p class="meta">{{ delimit . ", " ", and " }}</p>
         {{ end }}
 
         {{ with $.Params.location }}
-        <h4>Based</h4>
+        <h2 class="fact">Based</h2>
         <p class="meta">{{ . }}</p>
         {{ end }}
 
         {{ with $.Params.languages }}
-        <h4>Languages</h4>
+        <h2 class="fact">Languages</h2>
         <p class="meta">{{ delimit . ", " " and " }}</p>
         {{ end }}
 
         {{ with $.Params.availability }}
-        <h4>Availability</h4>
+        <h2 class="fact">Availability</h2>
         <p class="meta">{{ . }}</p>
         {{ end }}
 
         {{ with $.Params.credentials }}
-        <h4>Recognition</h4>
+        <h2 class="fact">Recognition</h2>
         <div class="chip-row">
           {{ range . }}<span class="chip chip--accent">{{ . }}</span>{{ end }}
         </div>
         {{ end }}
       </div>
     </div>
-    {{ end }}
 
   </div>
 </section>
@@ -127,19 +129,50 @@
     </div>
     {{ end }}
 
-    {{/* Elsewhere. The personal track record is not reproduced on this domain,
-         so the profile links out to it instead. The GitHub handle in
-         hugo.toml is deliberately not surfaced here: it is unverified, and a
-         wrong profile link on a credibility page is worse than none. */}}
-    {{ if .Params.portrait }}
+    {{/* How to reach the person. Each link comes from the profile's own front
+         matter, never from site params: those are Linda's. */}}
+    {{ if or .Params.website .Params.linkedin .Params.email }}
     <div class="chip-row" style="margin-top:2rem">
-      {{ with .Site.Params.founder }}<a class="chip chip--accent" href="{{ . }}" rel="external">Personal site, speaking and writing</a>{{ end }}
-      {{ with .Site.Params.linkedin }}<a class="chip chip--accent" href="{{ . }}" rel="external">LinkedIn</a>{{ end }}
+      {{ with .Params.website }}<a class="chip chip--accent" href="{{ . }}" rel="external">Website</a>{{ end }}
+      {{ with .Params.linkedin }}<a class="chip chip--accent" href="{{ . }}" rel="external">LinkedIn</a>{{ end }}
+      {{ with .Params.email }}<a class="chip chip--accent" href="mailto:{{ . }}">Email</a>{{ end }}
     </div>
     {{ end }}
 
   </div>
 </section>
+
+{{/* What the person has built, from front matter `built`. */}}
+{{ with .Params.built }}
+<section class="section section--ruled" id="built">
+  <div class="container">
+    {{ partial "section-header.html" (dict "eyebrow" "Built" "line1" "It started with" "line2" "a question." "italic" true) }}
+    {{ partial "built.html" . }}
+  </div>
+</section>
+{{ end }}
+
+{{/* The person's own offers. A hand-kept list in the front matter; every link
+     leaves this site, because the offer is theirs and not the community's. */}}
+{{ with .Params.offers }}
+<section class="section section--raised section--ruled" id="offers">
+  <div class="container">
+    {{ partial "section-header.html" (dict
+         "eyebrow" "Offers" "line1" "What you can book" "line2" (printf "with %s." $.Title)
+         "aside" "These are the consultant's own offers, on their own website. You book and agree on them directly with the consultant, not with the community.") }}
+    <div class="card-grid card-grid--wide">
+      {{ range . }}
+      <a class="card" href="{{ .url }}" rel="external">
+        <div class="card__body">
+          <span class="card__title">{{ .title }}</span>
+          {{ with .text }}<p class="meta">{{ . }}</p>{{ end }}
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
 
 {{ $siblings := where .CurrentSection.RegularPages "Permalink" "!=" .Permalink }}
 {{ with $siblings }}

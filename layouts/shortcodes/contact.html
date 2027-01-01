@@ -1,0 +1,5 @@
+{{- /* Email and short call. Both addresses live once, in hugo.toml params. */ -}}
+{{- $q := replace (querify "subject" "Incredible Consulting community") "+" "%20" -}}
+<p id="contact" style="scroll-margin-top:8rem"><a class="btn btn--primary" style="color:var(--text-on-accent)" href="{{ printf "mailto:%s?%s" .Site.Params.email $q | safeURL }}">Write to Linda</a>
+<a class="btn btn--outline" href="{{ .Site.Params.booking }}" rel="external">Book a short call</a><br>
+<span class="meta">{{ .Site.Params.email }}</span></p>

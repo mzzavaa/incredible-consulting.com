@@ -1,0 +1,7 @@
+# Partner companies, shown on /partners/. EMPTY ON PURPOSE until a real company
+# has agreed in writing to its name, text and link. No placeholder entries.
+#
+# - name: "Company name"
+#   text: "What the company does, in one sentence."
+#   meta: "City, country"
+#   url: "https://example.com/"

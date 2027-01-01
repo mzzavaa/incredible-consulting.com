@@ -1,0 +1,14 @@
+{{- /* Cards of things people have built. Input: a slice of dicts with title,
+       question, text, url and, on the homepage, by. */ -}}
+<div class="card-grid card-grid--wide"{{ if eq (len .) 4 }} style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"{{ end }}>
+  {{ range . }}
+  <a class="card" href="{{ .url }}" rel="external">
+    <div class="card__body">
+      {{ if .question }}<span class="eyebrow">{{ .title }}</span>{{ end }}
+      <span class="card__title">{{ .question | default .title }}</span>
+      {{ with .text }}<p class="meta">{{ . }}</p>{{ end }}
+      {{ with .by }}<span class="chip chip--bare">{{ . }}</span>{{ end }}
+    </div>
+  </a>
+  {{ end }}
+</div>

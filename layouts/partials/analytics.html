@@ -1,0 +1,11 @@
+{{- /* Plausible. Production builds only, so local previews are not counted.
+       The privacy notice (layouts/shortcodes/privacy.html) describes exactly
+       this. Change both together. */ -}}
+{{- if hugo.IsProduction }}{{ with .Site.Params.plausible_src }}
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="{{ . }}"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+{{ end }}{{ end -}}

@@ -18,14 +18,37 @@ disableKinds = ['taxonomy', 'term']
   resampleFilter = "Lanczos"
   quality = 88
 
+# The community site, January 2027. The pages of the former consulting practice
+# stay in content/ so nothing is lost, but they are not built. Their old
+# addresses redirect through `aliases` on the new pages. To bring a section
+# back, remove its line here and its aliases.
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+    files = [
+      "! case-studies/**",
+      "! contact/**",
+      "! engagements/**",
+      "! faq/**",
+      "! industries/**",
+      "! method/**",
+      "! platforms/**",
+      "! pricing/**",
+      "! services/**",
+      "! team/**",
+    ]
+
 [params]
-  description  = "AI, cloud, automation, and data consulting for teams that need working systems, not decks."
-  tagline      = "Consulting · Vienna · AI and Cloud"
-  email        = "hello@incredible-consulting.com"
+  description  = "A community of independent consultants and partner companies, with regular meetups. By invitation only."
+  tagline      = "Community · Freelance consultants · Partners"
+  # The short call. Used by the contact shortcode on /join/.
+  booking      = "https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/"
+  # Plausible analytics, production builds only. See layouts/partials/analytics.html.
+  plausible_src = "https://plausible.io/js/pa-GzHGXuyudLZOIZeq72jj0.js"
+  email        = "letstalk@lindamohamed.com"
   linkedin     = "https://www.linkedin.com/in/linda-mohamed"
   github       = "https://github.com/linda-mhmd"
-  # Booking URL deliberately not duplicated here. It lives once, in
-  # data/site.yaml, which is what the theme actually reads.
   parent       = "https://incredible-company.com/"
 
   # Sibling domains in the Incredible portfolio
@@ -36,35 +59,62 @@ disableKinds = ['taxonomy', 'term']
   founder        = "https://lindamohamed.com/"
 
 [[menus.main]]
-  name = "Philosophy"
-  url = "/method/"
+  name = "About"
+  url = "/about/"
   weight = 10
 [[menus.main]]
-  name = "Guilds"
-  url = "/services/"
+  name = "Meetups"
+  url = "/meetups/"
   weight = 20
 [[menus.main]]
-  name = "Work"
-  url = "/case-studies/"
+  name = "Consultants"
+  url = "/consultants/"
   weight = 30
 [[menus.main]]
-  name = "Who does it"
-  url = "/team/"
+  name = "Partners"
+  url = "/partners/"
   weight = 40
 [[menus.main]]
-  name = "Engagements"
-  url = "/engagements/"
+  name = "Contact"
+  url = "/join/"
   weight = 50
-[[menus.main]]
-  name = "Pricing"
-  url = "/pricing/"
-  weight = 60
 
+# Each parent is a footer column, each child a link in it.
 [[menus.footer]]
-  name = "Imprint"
-  url = "/legal/imprint/"
+  name = "Community"
+  identifier = "community"
   weight = 10
 [[menus.footer]]
-  name = "Privacy"
-  url = "/legal/privacy/"
+  name = "About"
+  parent = "community"
+  url = "/about/"
+  weight = 11
+[[menus.footer]]
+  name = "Meetups"
+  parent = "community"
+  url = "/meetups/"
+  weight = 12
+[[menus.footer]]
+  name = "Consultants"
+  parent = "community"
+  url = "/consultants/"
+  weight = 13
+[[menus.footer]]
+  name = "Partners"
+  parent = "community"
+  url = "/partners/"
+  weight = 14
+[[menus.footer]]
+  name = "Legal"
+  identifier = "legal"
   weight = 20
+[[menus.footer]]
+  name = "Imprint"
+  parent = "legal"
+  url = "/legal/imprint/"
+  weight = 21
+[[menus.footer]]
+  name = "Privacy"
+  parent = "legal"
+  url = "/legal/privacy/"
+  weight = 22

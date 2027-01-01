@@ -1,6 +1,6 @@
 ---
 title: "Datenschutzerklärung"
-description: "Privacy notice: a static site with no cookies, no analytics, and no forms. Hosting logs only."
+description: "Privacy notice: no cookies and no forms, cookie-free visitor counting with Plausible, and what happens when you write to us or book a call."
 weight: 20
 draft: false
 jurisdiction: "Austria"
