@@ -7,8 +7,8 @@ social_image: "img/mood/mechanism.webp"
 
 hero:
   eyebrow: "A community of independent consultants"
-  line_1: "Engineering"
-  line_2: "the impossible."
+  line_1: "We know"
+  line_2: "who to call."
   line_2_italic: false
   lede: >
     Some problems are too big for one person. Incredible Consulting brings
