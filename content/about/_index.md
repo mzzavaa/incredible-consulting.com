@@ -1,6 +1,6 @@
 ---
 title: "About the Community"
-description: "Incredible Consulting is a community of independent consultants. It is not a consulting company, it has no employees, and it does not sell projects."
+description: "Incredible Consulting is a community of independent technology consultants, connected by invitation."
 weight: 10
 draft: false
 image: "img/mood/armillary.webp"
@@ -18,9 +18,16 @@ aliases:
   - "/method/prototype/"
 ---
 
-Incredible Consulting brings together people who work as independent consultants,
-and consulting companies as partners. We are just starting. We meet regularly, and we
-keep a public list so that others can find us.
+Independent consultants have customers, partners and former colleagues. What they often
+do not have is a colleague to ask: for a second opinion on a hard problem, before a
+difficult decision, or when a project is too big for one person. This community is
+meant to be that.
+
+It brings together people who build things and share what they know. Consulting
+companies can be part of it as [partners](/partners/). We are just starting. We meet
+regularly, and we keep a public list so that others can find us.
+
+## How it works
 
 It is a community, not a consulting company. It does not take on projects or send
 invoices. Everyone listed here works under their own name, and you contact them

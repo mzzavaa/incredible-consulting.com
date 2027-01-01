@@ -40,7 +40,7 @@ disableKinds = ['taxonomy', 'term']
     ]
 
 [params]
-  description  = "A community of independent consultants and partner companies, with regular meetups. By invitation only."
+  description  = "A community of independent technology consultants who share what they learn and work together. By invitation only."
   tagline      = "Community · Freelance consultants · Partners"
   # The short call. Used by the contact shortcode on /join/.
   booking      = "https://bookings.cloud.microsoft/book/Letstalk@lindamohamed.com/"
@@ -70,10 +70,8 @@ disableKinds = ['taxonomy', 'term']
   name = "Consultants"
   url = "/consultants/"
   weight = 30
-[[menus.main]]
-  name = "Partners"
-  url = "/partners/"
-  weight = 40
+# Partners (/partners/, weight 40) joins this menu with the first partner company.
+# Until then it is linked from the footer and the About page.
 [[menus.main]]
   name = "Contact"
   url = "/join/"

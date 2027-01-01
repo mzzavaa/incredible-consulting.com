@@ -7,13 +7,13 @@ sublabel: "Consulting"
 # which offers an email and a short call.
 booking_url: "/join/#contact"
 primary_cta: "Get in touch"
-strapline: "A community of independent consultants. Not a company."
+strapline: "A community of independent technology consultants."
 cta_line_1: "Consult independently."
 cta_line_2: "Meet regularly."
 
 # Secondary hero control.
-secondary_cta: "Our meetups"
-secondary_cta_url: "/meetups/"
+secondary_cta: "About the community"
+secondary_cta_url: "/about/"
 
 # Default social card, used by head.html when a page sets neither social_image
 # nor image. Statement images carry their wording in the pixels, which is right

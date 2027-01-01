@@ -5,7 +5,7 @@
      "ctx" . "eyebrow" $h.eyebrow "line1" $h.line_1 "line2" $h.line_2
      "italic" $h.line_2_italic "lede" $h.lede "image" $h.image) }}
 
-{{/* 1. What this is, and what it is not. */}}
+{{/* 1. What this is. */}}
 <section class="section">
   <div class="container">
     <div class="split">
@@ -19,8 +19,27 @@
   </div>
 </section>
 
-{{/* 2. The three parts of the community. */}}
+{{/* 1b. Why an independent consultant would want this. */}}
+{{ with .Params.together }}
 <section class="section section--raised section--ruled">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="eyebrow">{{ .eyebrow }}</span>
+        <h2>{{ .line_1 }}
+          <span class="display__line-2 display__line-2--italic">{{ .line_2 }}</span>
+        </h2>
+      </div>
+      <div class="prose">
+        {{ range .paragraphs }}<p>{{ . }}</p>{{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{/* 2. The three parts of the community. */}}
+<section class="section">
   <div class="container">
     {{ partial "section-header.html" (dict
          "eyebrow" "The community" "line1" "Meet, be found,"
@@ -42,7 +61,7 @@
 {{/* 3. Who started it. A named face before the closing ask.
       Renders only while `founder` exists in content/_index.md. */}}
 {{ with .Params.founder }}
-<section class="section">
+<section class="section section--raised section--ruled">
   <div class="container">
     <div class="split">
       <div>
@@ -72,7 +91,7 @@
 
 {{/* 3b. The network, as facts with a source. */}}
 {{ with .Params.network }}
-<section class="section section--ruled" id="network">
+<section class="section" id="network">
   <div class="container">
     <div class="split">
       <div>
@@ -123,5 +142,5 @@
 {{ partial "cta-band.html" (dict "ctx" .
      "line1" "Curious?"
      "line2" "So are we."
-     "aside" "By invitation only. Write to Linda or book a short call if you want to know more.") }}
+     "aside" "Write to Linda or book a short call if you want to know more.") }}
 {{ end }}

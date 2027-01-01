@@ -1,6 +1,6 @@
 ---
 title: "Get in Touch"
-description: "The community is exclusive and by invitation only. If you want to know more, write to Linda or book a short call."
+description: "If you want to know more about the community, write to Linda or book a short call."
 weight: 50
 draft: false
 image: "img/mood/pen-and-paper.webp"

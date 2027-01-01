@@ -1,19 +1,20 @@
 ---
 title: "Incredible Consulting"
-description: "A community of independent consultants and partner companies, with regular meetups. By invitation only."
+description: "A community of independent technology consultants who share what they learn and work together. By invitation only."
 weight: 0
 draft: false
 social_image: "img/mood/mechanism.webp"
 
 hero:
-  eyebrow: "A community of independent consultants"
+  eyebrow: "A community of independent technology consultants"
   line_1: "We know"
   line_2: "who to call."
   line_2_italic: false
   lede: >
-    Some problems are too big for one person. Incredible Consulting brings
-    independent consultants together who like exactly those. It is a community, not
-    a company. It is just starting, and it is by invitation only.
+    Some problems are too big for one person. Incredible Consulting brings together
+    independent technology consultants who share what they learn, and who work
+    together when a problem needs more than one of them. Independent by choice,
+    connected by invitation.
   # Subject sits on the right, which is where the hero scrim is clear.
   image: "img/mood/mechanism.webp"
 
@@ -23,18 +24,28 @@ intro:
   paragraphs:
     - "A mechanical watch is made of small parts. Each one does a single job very well, and none of them can tell the time alone. That is how we think about hard technical problems, and about the people who solve them."
     - "Everyone here is independent, with their own business and their own name. What we have in common is that we like to build things, and that we know who to call when a problem is not ours."
-    - "Nothing is sold here. If you want to work with someone, you go to them directly."
+    - "If you want to work with someone, you go to them directly."
+
+# Why an independent consultant would want this.
+together:
+  eyebrow: "Why we meet"
+  line_1: "Independent does not"
+  line_2: "have to mean alone."
+  paragraphs:
+    - "When you work independently, you choose your projects, your customers and how you work. What you sometimes miss is a room full of colleagues you trust."
+    - "Someone to ask when a problem is hard. Someone to call when a project is too big for one person. That is the room we are building."
 
 ways:
   - title: "Meetups"
-    text: "Consultants meeting regularly, to talk about the work and get to know each other. By invitation only."
+    text: "Consultants meeting regularly, to talk about the work and get to know each other."
     link: "/meetups/"
   - title: "Consultants"
     text: "Freelance consultants, listed by name with what they do and how to reach them."
     link: "/consultants/"
-  - title: "Partners"
-    text: "Consulting companies that are part of the community, listed as what they are: companies."
-    link: "/partners/"
+  # Partners comes back here and in the main menu with the first partner company.
+  - title: "Shared methods"
+    text: "How we work, written down and open for everyone to use."
+    link: "https://incredible-consulting.org/method/"
 
 # Who Linda knows, shown with facts a visitor can check. Each number has a source:
 # 23 events and 13 countries: counted from incredible-consulting.org/talks/ on 1 January 2027

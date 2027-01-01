@@ -40,5 +40,5 @@ aliases:
   - "/team/"
 ---
 
-The freelance consultants in the community. Each profile links to the consultant's
-own website and offers, and you contact them directly.
+The list starts with Linda, who started the community. Each profile links to the
+consultant's own website and offers, and you contact them directly.

@@ -9,7 +9,8 @@
 A community of independent consultants that meets regularly.
 
 - **Freelance consultants** are listed on `/consultants/`.
-- **Consulting companies** are listed as partners on `/partners/`.
+- **Consulting companies** are listed as partners on `/partners/`. The page is not in
+  the main menu until the first partner is listed (see `hugo.toml`).
 - **Meetups** are described on `/meetups/`, without dates.
 
 On 1 January 2027 Linda decided that access is by invitation and that the pages show
@@ -68,7 +69,7 @@ The data files `process`, `engagements`, `case-studies`, `results`, `comparison`
 Plausible, without cookies, set in `hugo.toml` as `plausible_src`. If the
 analytics or the way people get in touch changes, change
 `layouts/shortcodes/privacy.html` first. The shared notice in the theme still
-says "no analytics", which is true for the sibling sites and not for this one.
+says "no analytics", which is not true for this site or incredible-consulting.org.
 
 ## Images
 
