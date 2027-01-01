@@ -3,7 +3,7 @@ title: "Consultants"
 description: "The freelance consultants in the community, with what they do and how to reach them."
 weight: 30
 draft: false
-image: "img/mood/instrument-case.webp"
+image: "img/mood/calipers.webp"
 eyebrow: "Consultants"
 headline_2: "Listed by name."
 aliases:

@@ -3,7 +3,7 @@ title: "Partners"
 description: "The consulting companies that are partners of the community."
 weight: 40
 draft: false
-image: "img/mood/sphere.webp"
+image: "img/mood/gyroscope.webp"
 eyebrow: "Partners"
 headline_2: "Companies in the community."
 listing: "partners"

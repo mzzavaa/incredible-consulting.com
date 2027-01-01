@@ -16,3 +16,15 @@ h2.fact {
   color: var(--text-primary);
   margin: 0;
 }
+
+/* Wide screens: the text starts further in, so the dark side of the hero has to
+   reach further too. Without this the text lands on the bright part of a picture. */
+@media (min-width: 1600px) {
+  .hero__media::after {
+    background: linear-gradient(
+      90deg,
+      var(--surface-page) 22%,
+      color-mix(in srgb, var(--surface-page) 84%, transparent) 46%,
+      color-mix(in srgb, var(--surface-page) 12%, transparent) 76%);
+  }
+}
