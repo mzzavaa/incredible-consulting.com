@@ -1,0 +1,12 @@
+{{- /* A diagram, drawn in the site's own colours and fonts.
+       Usage: slide src="otto-costs" alt="..." caption="..." lang="de" (lang only if the slide is not English) */ -}}
+{{- $f := printf "slides/%s.svg" (.Get "src") -}}
+{{- $r := resources.Get $f -}}
+{{- if not $r }}{{ errorf "slide not found: %s (%s)" $f .Position }}{{ end -}}
+{{- $svg := $r.Content -}}
+{{- $svg = replace $svg "<svg " (printf "<svg role=\"img\" aria-label=\"%s\" " (.Get "alt" | htmlEscape)) 1 -}}
+<figure class="slide">
+  <div class="slide__frame" tabindex="0" role="group" aria-label="Diagram, scrolls sideways on small screens"{{ with .Get "lang" }} lang="{{ . }}"{{ end }}>{{ $svg | safeHTML }}</div>
+  <p class="slide__hint" aria-hidden="true">Swipe sideways to see the whole diagram.</p>
+  {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

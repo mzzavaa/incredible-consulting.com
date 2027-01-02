@@ -16,7 +16,6 @@ work.
 
 | Sector | Position |
 |---|---|
-| [Energy and utilities](/industries/energy-and-utilities/) | Delivered. Active engagement in grid and infrastructure spatial analysis |
 | [Manufacturing and logistics](/industries/manufacturing-and-logistics/) | Transferred. Operations automation patterns, no named engagement in the sector yet |
 | [Financial services](/industries/financial-services/) | Transferred. Regulated architecture and residency work, no named engagement in the sector yet |
 | [Public sector](/industries/public-sector/) | Adjacent. Publicly funded research and governance work rather than a delivered public authority project |
@@ -28,9 +27,9 @@ second meeting.
 
 More than the sector pages of most consultancies imply. The four recurring problem
 shapes on this site, agents and process automation, document and knowledge
-analysis, geospatial analysis, and media pipelines, are not sector-specific. A
+analysis, map data, and media pipelines, are not sector-specific. A
 verifiable-selection pattern built for video applies directly to contract
-extraction. A hybrid split designed for grid data applies to patient data.
+extraction. A hybrid split designed for one kind of sensitive data applies to another.
 
 What does not transfer is domain knowledge: the regulation, the vocabulary, and
 what a plausible answer looks like to an expert. That comes from your side of the

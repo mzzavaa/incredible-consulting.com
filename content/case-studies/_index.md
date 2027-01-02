@@ -23,11 +23,8 @@ At proposal stage, for a serious buyer, a reference call can usually be arranged
 with a client who has agreed to take one. That is a better signal than a logo
 wall, and it is harder to fake.
 
-## The three
+## The two
 
-- [**Conversational GIS for Grid Analysis**](/case-studies/geo-ai-platform/).
-  Spatial analysis that queued behind a handful of specialists, opened up to
-  domain experts through questions asked in plain German.
 - [**Multi-Agent Automation Hub**](/case-studies/automation-hub/). Five
   half-automated back-office workflows consolidated behind one conversational
   entry point, with infrastructure as code and a deployment pipeline.

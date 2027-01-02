@@ -99,9 +99,9 @@ subject; it is for figures, never for a hero.
 | File | Ratio | Used by |
 |---|---|---|
 | `linda-mohamed-portrait.jpg` | 4:5 | `/consultants/linda-mohamed/` portrait slot |
-| `linda-mohamed-stage-cnda-2026.jpg` | 4:5 portrait | Homepage founder band. Cloud Native Days Austria 2026, photo by Gisiphotography (Gisi Taschner, Carl Hohenbalken) |
-| `linda-mohamed-vienna.jpg` | 16:9 | Her social card on the profile page. Was the homepage founder band until 14 November 2026 |
-| `linda-mohamed-community-day.jpg` | 3:2 | `/consultants/linda-mohamed/` documentary figure |
+| `linda-mohamed-stage-cnda-2026.jpg` | 4:5 portrait | Homepage founder band. Cloud Native Days Austria 2026, photo by Gisiphotography (Gisi Taschner, Carl Hohenbalken), from the Cloud Native Days Austria website |
+| `linda-mohamed-vienna.jpg` | 16:9 | Her social card on the profile page. Was the homepage founder band until 14 November 2026. Also on `/about/`. Photo by Dmytro Hlotenko |
+| `linda-mohamed-community-day.jpg` | 3:2 | `/consultants/linda-mohamed/` documentary figure. Photo by Dmytro Hlotenko |
 
 Provenance: frames from the founder's own 2026 intro deck, colour graded to sit
 on the near-black canvas and not otherwise altered. Do not replace these with

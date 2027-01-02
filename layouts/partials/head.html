@@ -1,0 +1,38 @@
+{{- /* The theme's head.html with two changes: a page can set page_title for search results, and the italic font is published. */ -}}
+{{- $tokens := resources.Get "css/tokens.css" -}}
+{{- $base   := resources.Get "css/base.css" -}}
+{{- $comp   := resources.Get "css/components.css" -}}
+{{- $css    := slice $tokens $base $comp | resources.Concat "css/incredible.css" | minify | fingerprint -}}
+
+{{- $serif  := resources.Get "fonts/Newsreader[opsz,wght].woff2" -}}
+{{- /* Italic is not preloaded, only published, so that the stylesheet finds it. */ -}}
+{{- with resources.Get "fonts/Newsreader-Italic[opsz,wght].woff2" }}{{ .Publish }}{{ end -}}
+{{- $inter  := resources.Get "fonts/Inter[wght].woff2" -}}
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ with .Params.page_title }}{{ . }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<link rel="canonical" href="{{ .Permalink }}">
+
+{{/* Self-hosted, preloaded, font-display swap. No layout shift, no CDN. */}}
+{{- with $serif }}<link rel="preload" as="font" type="font/woff2" href="{{ .RelPermalink }}" crossorigin>{{ end }}
+{{- with $inter }}<link rel="preload" as="font" type="font/woff2" href="{{ .RelPermalink }}" crossorigin>{{ end }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+
+{{ template "_internal/opengraph.html" . }}
+
+{{/* Social card. One param drives the hero and the share image, unless a page
+     sets social_image to override it, which is what the statement images with
+     baked-in wording are for. Falls back to the site default in data/site.yaml.
+     JPEG rather than WebP: several platforms still refuse WebP previews. */}}
+{{- $social := resources.Get (or .Params.social_image .Params.image hugo.Data.site.social_image) -}}
+{{- with $social }}{{ $card := .Resize "1200x jpeg q82" }}
+<meta property="og:image" content="{{ $card.Permalink }}">
+<meta property="og:image:width" content="{{ $card.Width }}">
+<meta property="og:image:height" content="{{ $card.Height }}">
+<meta name="twitter:card" content="summary_large_image">
+{{ end -}}

@@ -13,15 +13,6 @@
 # from the mockup and attributed to engagements that do not exist. They were
 # removed rather than reused.
 
-- slug: geo-query-time
-  value: "Days to minutes"
-  metric: "Days to minutes"
-  label: "Spatial query turnaround"
-  source: "Conversational GIS for Grid Analysis"
-  description: "Analysis requests that queued behind GIS specialists for days now answered in minutes by the requester."
-  case_study: geo-ai-platform
-  category: delivery-speed
-
 - slug: validation-layers
   value: "Six"
   metric: "Six validation layers"

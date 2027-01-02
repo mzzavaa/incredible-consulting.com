@@ -30,14 +30,18 @@ focus:
   - "Automation of operational work"
   - "Data platforms that AI can actually use"
 image: "images/linda-mohamed-community-day.jpg"
-image_caption: "Running a session at an AWS Community Day."
+image_caption: "Running a session at an AWS Community Day. Photo: Dmytro Hlotenko"
 # What this person has built. Shown here and on the homepage. Maintained by hand.
 # Every number must be on the page it links to (checked 1 January 2027).
 built:
   - title: "AI Film Crew"
     question: "Can AI agents edit a conference video?"
     text: "493 unedited clips from AWS re:Invent were the reason. The pipeline turns a raw conference video into a published one in under three minutes, for about EUR 0.34 per clip."
-    url: "https://www.lindamohamed.com/blog/how-I-built-an-AI-film-crew-on-aws"
+    url: "https://incredible-consulting.org/builds/ai-film-crew/"
+  - title: "OTTO"
+    question: "Can AI agents help run a user group?"
+    text: "OTTO is a helper in Slack, made of four AI agents, for about EUR 30 a month. Built by two people. In the first version all four AI agents shared one key, so the logs could not show which AI agent did what. The page explains what changed."
+    url: "https://incredible-consulting.org/builds/otto/"
   - title: "AI Solutions Wiki"
     question: "What if everything about building AI systems were free to read?"
     text: "An open reference for building AI that survives production: guides, patterns, comparisons and a glossary."
@@ -96,6 +100,29 @@ more than 2,000 members, founded the AWS Women's User Group Vienna, co-organises
 Engineering Vienna, chaired the AWS Community DACH for four years, and is vice chair
 of the funding advisory board of netidee, which supports open source projects in
 Austria.
+
+## The path so far
+
+- **Since 2025:** independent, working on AI systems, prototypes, workshops and architecture
+- **2022 to 2024:** head of an AWS practice, with a team of around ten engineers
+- **2019 to 2022:** cloud consultant, mostly serverless systems
+- **2018 to 2019:** automation projects in Austria and Germany
+- **2014 to 2018:** developer, business analyst and product owner at a telecom company, and a
+  degree in business informatics next to the job
+- **2013:** first job in IT, looking after workstations and answering support questions
+
+The employers and details are on [lindamohamed.com](https://www.lindamohamed.com/about).
+
+## One prototype, four customer projects
+
+In 2024 Linda built a prototype that reads a video: what is said, what is shown and who
+is in it. It cost about EUR 0.36 per video. Companies saw the demo, and four projects
+came out of it: news videos from a smartphone, highlights from races, better transcripts
+for broadcasting, and event videos that edit themselves. The
+[full story](https://www.lindamohamed.com/blog/from-ai-prototype-to-enterprise-solution)
+is on lindamohamed.com. Customers are not named there or here.
+
+## Trying things out
 
 Linda usually finds out whether something works by building it. Some of that ends up
 on stage, sometimes together with juggling balls: talks and slides are on

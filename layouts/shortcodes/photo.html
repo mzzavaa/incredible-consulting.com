@@ -1,0 +1,4 @@
+{{- /* A real photo of a person inside a text page.
+       Usage: photo src="images/x.jpg" alt="..." ratio="portrait|case|square" caption="..." (ratio and caption are optional) */ -}}
+{{- $ratio := .Get "ratio" | default "portrait" -}}
+<div class="photo photo--{{ $ratio }}">{{ partial "image-slot.html" (dict "src" (.Get "src") "ratio" $ratio "alt" (.Get "alt")) }}{{ with .Get "caption" }}<p class="photo__caption">{{ . }}</p>{{ end }}</div>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500">
+<rect x="0" width="960" height="500" fill="#0A0A0B"/>
+<text x="56" y="50" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#B8925A" font-weight="500" letter-spacing="2.2">HIGHLIGHTS FROM RACES</text>
+<text x="56" y="92" font-family="Newsreader, Georgia, serif" font-size="36" fill="#F2EFE9" font-weight="400">From several cameras to one video</text>
+<rect x="56" y="157" width="132" height="54" rx="4" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<text x="122" y="189.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Fixed camera</text>
+<rect x="56" y="233" width="132" height="54" rx="4" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<text x="122" y="265.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Fixed camera</text>
+<rect x="56" y="309" width="132" height="54" rx="4" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<text x="122" y="341.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Fixed camera</text>
+<rect x="236" y="202" width="160" height="116" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="316" y="247.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Synchronise</text>
+<text x="316" y="265.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">the same moment in</text>
+<text x="316" y="283.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">every picture</text>
+<rect x="434" y="202" width="160" height="116" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="514" y="247.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Detect and track</text>
+<text x="514" y="265.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">which athlete is</text>
+<text x="514" y="283.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">where</text>
+<rect x="631" y="202" width="150" height="116" rx="4" fill="#1B1A19" stroke="#B8925A" stroke-width="1.2"/>
+<text x="706" y="247.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Edit</text>
+<text x="706" y="265.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">choose and cut,</text>
+<text x="706" y="283.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">automatically</text>
+<rect x="812" y="233" width="92" height="54" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="858" y="265.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Highlight</text>
+<polyline points="188,184 212,184 212,260 236,260" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polyline points="188,260 212,260 212,260 236,260" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="236.0,260.0 227.0,264.5 227.0,255.5" fill="#B8925A"/>
+<polyline points="188,336 212,336 212,260 236,260" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polyline points="396,260 434,260" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="434.0,260.0 425.0,264.5 425.0,255.5" fill="#B8925A"/>
+<polyline points="594,260 631,260" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="631.0,260.0 622.0,264.5 622.0,255.5" fill="#B8925A"/>
+<polyline points="781,260 812,260" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="812.0,260.0 803.0,264.5 803.0,255.5" fill="#B8925A"/>
+<polyline points="56,396 904,396" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="904.0,396.0 895.0,400.5 895.0,391.5" fill="#B8925A"/>
+<circle cx="56" cy="396" r="5" fill="#B8925A" stroke="#B8925A" stroke-width="1.5"/>
+<text x="56" y="428" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">Filmed</text>
+<text x="904" y="428" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" text-anchor="end" font-weight="400">Delivered</text>
+<text x="480" y="428" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#D8B584" text-anchor="middle" font-weight="400">The limit: delivery within minutes</text>
+</svg>

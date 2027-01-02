@@ -28,3 +28,31 @@ h2.fact {
       color-mix(in srgb, var(--surface-page) 12%, transparent) 76%);
   }
 }
+
+/* Long German words in the legal texts were wider than a phone. */
+.prose h2, .prose h3, .prose p, .prose a { overflow-wrap: break-word; }
+[lang|="de"] { hyphens: auto; }
+.prose [lang="en"] { hyphens: manual; }
+@media (max-width: 420px) {
+  h1[lang|="de"] { font-size: 1.75rem; overflow-wrap: break-word; }
+}
+
+/* Facts beside the photo of a person. */
+.facts { list-style: none; margin: 1.75rem 0; padding: 0; }
+.facts li { padding: .7rem 0; border-top: 1px solid var(--border-hairline, rgba(255,255,255,.12)); color: var(--text-secondary); }
+.facts strong { color: var(--text-primary); font-weight: 600; }
+.photo { max-width: 22rem; margin-block: 2rem; }
+.photo--case { max-width: 36rem; }
+.photo--square { max-width: 28rem; }
+.img-slot--square { aspect-ratio: 1; }
+.photo__caption { margin: .9rem 0 0; font-size: var(--size-small); line-height: 1.55; color: var(--text-secondary); }
+
+/* Diagrams on the project pages. */
+.slide { margin: 2.5rem 0; }
+.slide__frame { overflow-x: auto; border: 1px solid var(--rule-strong); border-radius: 4px; }
+.slide__frame:focus-visible { outline: var(--focus-width) solid var(--focus-ring); outline-offset: var(--focus-offset); }
+.slide svg { display: block; width: 100%; height: auto; max-width: none; }
+.slide__hint { display: none; margin: .6rem 0 0; font-size: var(--size-small); color: var(--accent-strong); }
+.slide figcaption { margin-top: .9rem; font-size: var(--size-small); line-height: 1.55; color: var(--text-secondary); max-width: var(--measure); }
+@media (min-width: 1240px) { .slide { width: 54rem; } }
+@media (max-width: 760px) { .slide svg { width: 46rem; } .slide__hint { display: block; } }

@@ -50,9 +50,8 @@ applicable to document extraction: a model selects from a source, and the
 selection must be checkable against that source structurally rather than by asking
 a second model whether the first was right.
 
-The hybrid split designed for sensitive infrastructure data in
-[the grid engagement](/case-studies/geo-ai-platform/) is the same architecture
-question with different regulators.
+A hybrid split designed for sensitive data is the same architecture question with
+different regulators.
 
 ## Where to start
 

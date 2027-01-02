@@ -8,8 +8,7 @@ eyebrow: "Legal"
 headline_2: "The statutory notices."
 ---
 
-- [**Impressum**](/legal/imprint/). Who runs this website. In German, as Austrian
-  law requires.
+- [**Impressum**](/legal/imprint/). Who runs this website. In German.
 - [**Privacy**](/legal/privacy/). What happens to your data, with an English
   summary at the end.
 

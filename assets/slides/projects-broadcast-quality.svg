@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470">
+<rect x="0" width="960" height="470" fill="#0A0A0B"/>
+<text x="56" y="50" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#B8925A" font-weight="500" letter-spacing="2.2">QUALITY OF THE TRANSCRIPTS</text>
+<text x="56" y="92" font-family="Newsreader, Georgia, serif" font-size="36" fill="#F2EFE9" font-weight="400">Before, after and the target</text>
+<text x="56" y="172" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#F2EFE9" font-weight="500">Before</text>
+<text x="56" y="196" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#A9A39A" font-weight="400">the existing transcripts</text>
+<rect x="300" y="150" width="560" height="50" rx="2" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<rect x="300" y="150" width="448" height="50" rx="2" fill="#6B5638" stroke="#6B5638" stroke-width="1.2"/>
+<text x="316" y="182" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#F2EFE9" font-weight="500">80%</text>
+<text x="56" y="256" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#F2EFE9" font-weight="500">Uplift</text>
+<text x="56" y="280" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#A9A39A" font-weight="400">named in the article</text>
+<rect x="300" y="234" width="560" height="50" rx="2" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<rect x="300" y="234" width="532" height="50" rx="2" fill="#8C6C3C" stroke="#8C6C3C" stroke-width="1.2"/>
+<text x="316" y="266" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#F2EFE9" font-weight="500">95%</text>
+<text x="56" y="340" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#F2EFE9" font-weight="500">Target</text>
+<text x="56" y="364" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#A9A39A" font-weight="400">set at the start</text>
+<rect x="300" y="318" width="560" height="50" rx="2" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<rect x="300" y="318" width="543.2" height="50" rx="2" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="316" y="350" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#0A0A0B" font-weight="500">97% or more</text>
+<text x="300" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">0</text>
+<text x="860" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="end" font-weight="400">100%</text>
+<text x="56" y="446" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#A9A39A" font-weight="400">How the percentages were measured is not public.</text>
+</svg>

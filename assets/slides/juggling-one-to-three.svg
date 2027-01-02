@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640">
+<rect width="960" height="640" fill="#0A0A0B"/>
+<text x="56" y="50" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#B8925A" font-weight="500" letter-spacing="2.2">FOUR STEPS, SAME THROW</text>
+<text x="56" y="92" font-family="Newsreader, Georgia, serif" font-size="36" fill="#F2EFE9" font-weight="400">From one ball to three</text>
+<text x="56" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#A9A39A" font-weight="400">Nothing new is added but a ball. The throw stays the one from step 1.</text>
+<polyline points="56,590 96,590" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<text x="56" y="616" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">Seen by the person who juggles: the left hand is on the left.</text>
+<rect x="56" y="152" width="200" height="412" rx="4" fill="#111112" stroke="#34322F" stroke-width="1.2"/>
+<rect x="56" y="152" width="200" height="3" rx="0" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="72" y="190" font-family="Newsreader, Georgia, serif" font-size="26" fill="#D8B584" font-weight="400">1</text>
+<text x="94" y="189" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F2EFE9" font-weight="500">One ball</text>
+<path d="M176.5,366.0 L175.1,356.6 L173.6,347.5 L172.2,338.7 L170.8,330.3 L169.3,322.2 L167.9,314.3 L166.5,306.8 L165.0,299.7 L163.6,292.8 L162.2,286.3 L160.7,280.1 L159.3,274.2 L157.8,268.6 L156.4,263.3 L155.0,258.4 L153.5,253.8 L152.1,249.4 L150.7,245.5 L149.2,241.8 L147.8,238.4 L146.4,235.4 L144.9,232.7 L143.5,230.3 L142.1,228.2 L140.6,226.5 L139.2,225.1 L137.8,223.9 L136.3,223.1 L134.9,222.7 L133.4,222.5 L132.0,222.7 L130.6,223.1 L129.1,223.9 L127.7,225.1 L126.3,226.5 L124.8,228.2 L123.4,230.3 L122.0,232.7 L120.5,235.4 L119.1,238.4 L117.7,241.8 L116.2,245.5 L114.8,249.4 L113.4,253.8 L111.9,258.4 L110.5,263.3 L109.1,268.6 L107.6,274.2 L106.2,280.1 L104.7,286.3 L103.3,292.8 L101.9,299.7 L100.4,306.8 L99.0,314.3 L97.6,322.2 L96.1,330.3 L94.7,338.7 L93.3,347.5 L91.8,356.6 L90.4,366.0" fill="none" stroke="#B8925A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="162.2,286.3 170.6,296.7 158.9,299.3" fill="#B8925A"/>
+<path d="M135.5,366.0 L136.9,356.6 L138.4,347.5 L139.8,338.7 L141.2,330.3 L142.7,322.2 L144.1,314.3 L145.5,306.8 L147.0,299.7 L148.4,292.8 L149.8,286.3 L151.3,280.1 L152.7,274.2 L154.2,268.6 L155.6,263.3 L157.0,258.4 L158.5,253.8 L159.9,249.4 L161.3,245.5 L162.8,241.8 L164.2,238.4 L165.6,235.4 L167.1,232.7 L168.5,230.3 L169.9,228.2 L171.4,226.5 L172.8,225.1 L174.2,223.9 L175.7,223.1 L177.1,222.7 L178.6,222.5 L180.0,222.7 L181.4,223.1 L182.9,223.9 L184.3,225.1 L185.7,226.5 L187.2,228.2 L188.6,230.3 L190.0,232.7 L191.5,235.4 L192.9,238.4 L194.3,241.8 L195.8,245.5 L197.2,249.4 L198.6,253.8 L200.1,258.4 L201.5,263.3 L202.9,268.6 L204.4,274.2 L205.8,280.1 L207.3,286.3 L208.7,292.8 L210.1,299.7 L211.6,306.8 L213.0,314.3 L214.4,322.2 L215.9,330.3 L217.3,338.7 L218.7,347.5 L220.2,356.6 L221.6,366.0" fill="none" stroke="#EBD3AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="149.8,286.3 153.1,299.3 141.4,296.7" fill="#EBD3AC"/>
+<path d="M79.4,368.0 C81.6,379.8 99.2,379.8 101.4,368.0" fill="none" stroke="#F2EFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M165.5,368.0 C167.7,379.8 185.3,379.8 187.5,368.0" fill="none" stroke="#F2EFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="133.45" cy="222.5" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="133.45" y="227.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">1</text>
+<text x="72" y="414" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">Right to left, then back.</text>
+<text x="72" y="433.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">Same height each time.</text>
+<polyline points="72,496 240,496" fill="none" stroke="#34322F" stroke-width="1.5"/>
+<text x="72" y="516" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#D8B584" font-weight="500">Next step when</text>
+<text x="72" y="535" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">It lands in the other hand</text>
+<text x="72" y="553.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">without a step.</text>
+<rect x="272" y="152" width="200" height="412" rx="4" fill="#111112" stroke="#34322F" stroke-width="1.2"/>
+<rect x="272" y="152" width="200" height="3" rx="0" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="288" y="190" font-family="Newsreader, Georgia, serif" font-size="26" fill="#D8B584" font-weight="400">2</text>
+<text x="310" y="189" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F2EFE9" font-weight="500">Two balls</text>
+<path d="M392.5,366.0 L391.1,356.6 L389.6,347.5 L388.2,338.7 L386.8,330.3 L385.3,322.2 L383.9,314.3 L382.5,306.8 L381.0,299.7 L379.6,292.8 L378.1,286.3 L376.7,280.1 L375.3,274.2 L373.8,268.6 L372.4,263.3 L371.0,258.4 L369.5,253.8 L368.1,249.4 L366.7,245.5 L365.2,241.8 L363.8,238.4 L362.4,235.4 L360.9,232.7 L359.5,230.3 L358.1,228.2 L356.6,226.5 L355.2,225.1 L353.8,223.9 L352.3,223.1 L350.9,222.7 L349.4,222.5 L348.0,222.7 L346.6,223.1 L345.1,223.9 L343.7,225.1 L342.3,226.5 L340.8,228.2 L339.4,230.3 L338.0,232.7 L336.5,235.4 L335.1,238.4 L333.7,241.8 L332.2,245.5 L330.8,249.4 L329.4,253.8 L327.9,258.4 L326.5,263.3 L325.1,268.6 L323.6,274.2 L322.2,280.1 L320.8,286.3 L319.3,292.8 L317.9,299.7 L316.4,306.8 L315.0,314.3 L313.6,322.2 L312.1,330.3 L310.7,338.7 L309.3,347.5 L307.8,356.6 L306.4,366.0" fill="none" stroke="#B8925A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="378.1,286.3 386.6,296.7 374.9,299.3" fill="#B8925A"/>
+<path d="M351.5,366.0 L352.9,356.6 L354.4,347.5 L355.8,338.7 L357.2,330.3 L358.7,322.2 L360.1,314.3 L361.5,306.8 L363.0,299.7 L364.4,292.8 L365.9,286.3 L367.3,280.1 L368.7,274.2 L370.2,268.6 L371.6,263.3 L373.0,258.4 L374.5,253.8 L375.9,249.4 L377.3,245.5 L378.8,241.8 L380.2,238.4 L381.6,235.4 L383.1,232.7 L384.5,230.3 L385.9,228.2 L387.4,226.5 L388.8,225.1 L390.2,223.9 L391.7,223.1 L393.1,222.7 L394.6,222.5 L396.0,222.7 L397.4,223.1 L398.9,223.9 L400.3,225.1 L401.7,226.5 L403.2,228.2 L404.6,230.3 L406.0,232.7 L407.5,235.4 L408.9,238.4 L410.3,241.8 L411.8,245.5 L413.2,249.4 L414.6,253.8 L416.1,258.4 L417.5,263.3 L418.9,268.6 L420.4,274.2 L421.8,280.1 L423.2,286.3 L424.7,292.8 L426.1,299.7 L427.6,306.8 L429.0,314.3 L430.4,322.2 L431.9,330.3 L433.3,338.7 L434.7,347.5 L436.2,356.6 L437.6,366.0" fill="none" stroke="#EBD3AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="365.9,286.3 369.1,299.3 357.4,296.7" fill="#EBD3AC"/>
+<path d="M340.5,368.0 C342.7,379.8 360.3,379.8 362.5,368.0" fill="none" stroke="#F2EFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426.6,368.0 C428.8,379.8 446.4,379.8 448.6,368.0" fill="none" stroke="#F2EFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349.45" cy="222.5" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="349.45" y="227.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">1</text>
+<circle cx="351.5" cy="360.875" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="351.5" y="365.875" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">2</text>
+<text x="288" y="414" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">One in each hand. Throw</text>
+<text x="288" y="433.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">2 when 1 is at the top.</text>
+<text x="288" y="453.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">Catch both and stop.</text>
+<polyline points="288,496 456,496" fill="none" stroke="#34322F" stroke-width="1.5"/>
+<text x="288" y="516" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#D8B584" font-weight="500">Next step when</text>
+<text x="288" y="535" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">Ball 2 flies as high as</text>
+<text x="288" y="553.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">ball 1.</text>
+<rect x="488" y="152" width="200" height="412" rx="4" fill="#111112" stroke="#34322F" stroke-width="1.2"/>
+<rect x="488" y="152" width="200" height="3" rx="0" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="504" y="190" font-family="Newsreader, Georgia, serif" font-size="26" fill="#D8B584" font-weight="400">3</text>
+<text x="526" y="189" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F2EFE9" font-weight="500">Three throws, stop</text>
+<path d="M608.5,366.0 L607.1,356.6 L605.6,347.5 L604.2,338.7 L602.8,330.3 L601.3,322.2 L599.9,314.3 L598.5,306.8 L597.0,299.7 L595.6,292.8 L594.1,286.3 L592.7,280.1 L591.3,274.2 L589.8,268.6 L588.4,263.3 L587.0,258.4 L585.5,253.8 L584.1,249.4 L582.7,245.5 L581.2,241.8 L579.8,238.4 L578.4,235.4 L576.9,232.7 L575.5,230.3 L574.1,228.2 L572.6,226.5 L571.2,225.1 L569.8,223.9 L568.3,223.1 L566.9,222.7 L565.5,222.5 L564.0,222.7 L562.6,223.1 L561.1,223.9 L559.7,225.1 L558.3,226.5 L556.8,228.2 L555.4,230.3 L554.0,232.7 L552.5,235.4 L551.1,238.4 L549.7,241.8 L548.2,245.5 L546.8,249.4 L545.4,253.8 L543.9,258.4 L542.5,263.3 L541.1,268.6 L539.6,274.2 L538.2,280.1 L536.8,286.3 L535.3,292.8 L533.9,299.7 L532.4,306.8 L531.0,314.3 L529.6,322.2 L528.1,330.3 L526.7,338.7 L525.3,347.5 L523.8,356.6 L522.4,366.0" fill="none" stroke="#B8925A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="594.1,286.3 602.6,296.7 590.9,299.3" fill="#B8925A"/>
+<path d="M567.5,366.0 L568.9,356.6 L570.4,347.5 L571.8,338.7 L573.2,330.3 L574.7,322.2 L576.1,314.3 L577.5,306.8 L579.0,299.7 L580.4,292.8 L581.9,286.3 L583.3,280.1 L584.7,274.2 L586.2,268.6 L587.6,263.3 L589.0,258.4 L590.5,253.8 L591.9,249.4 L593.3,245.5 L594.8,241.8 L596.2,238.4 L597.6,235.4 L599.1,232.7 L600.5,230.3 L601.9,228.2 L603.4,226.5 L604.8,225.1 L606.2,223.9 L607.7,223.1 L609.1,222.7 L610.5,222.5 L612.0,222.7 L613.4,223.1 L614.9,223.9 L616.3,225.1 L617.7,226.5 L619.2,228.2 L620.6,230.3 L622.0,232.7 L623.5,235.4 L624.9,238.4 L626.3,241.8 L627.8,245.5 L629.2,249.4 L630.6,253.8 L632.1,258.4 L633.5,263.3 L634.9,268.6 L636.4,274.2 L637.8,280.1 L639.2,286.3 L640.7,292.8 L642.1,299.7 L643.6,306.8 L645.0,314.3 L646.4,322.2 L647.9,330.3 L649.3,338.7 L650.7,347.5 L652.2,356.6 L653.6,366.0" fill="none" stroke="#EBD3AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="581.9,286.3 585.1,299.3 573.4,296.7" fill="#EBD3AC"/>
+<path d="M511.4,368.0 C513.6,379.8 531.2,379.8 533.4,368.0" fill="none" stroke="#F2EFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M597.5,368.0 C599.7,379.8 617.3,379.8 619.5,368.0" fill="none" stroke="#F2EFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="529.237" cy="324.037" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="529.237" y="329.037" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">1</text>
+<circle cx="610.55" cy="222.5" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="610.55" y="227.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">2</text>
+<circle cx="608.5" cy="360.875" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="608.5" y="365.875" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">3</text>
+<text x="504" y="414" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">Two in the right hand,</text>
+<text x="504" y="433.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">one in the left. Throw,</text>
+<text x="504" y="453.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">throw, throw. Catch and</text>
+<text x="504" y="472.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">stop.</text>
+<polyline points="504,496 672,496" fill="none" stroke="#34322F" stroke-width="1.5"/>
+<text x="504" y="516" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#D8B584" font-weight="500">Next step when</text>
+<text x="504" y="535" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">Two balls end in the left</text>
+<text x="504" y="553.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">hand, one in the right.</text>
+<rect x="704" y="152" width="200" height="412" rx="4" fill="#111112" stroke="#34322F" stroke-width="1.2"/>
+<rect x="704" y="152" width="200" height="3" rx="0" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="720" y="190" font-family="Newsreader, Georgia, serif" font-size="26" fill="#D8B584" font-weight="400">4</text>
+<text x="742" y="189" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F2EFE9" font-weight="500">Keep going</text>
+<path d="M824.5,366.0 L823.1,356.6 L821.6,347.5 L820.2,338.7 L818.8,330.3 L817.3,322.2 L815.9,314.3 L814.5,306.8 L813.0,299.7 L811.6,292.8 L810.1,286.3 L808.7,280.1 L807.3,274.2 L805.8,268.6 L804.4,263.3 L803.0,258.4 L801.5,253.8 L800.1,249.4 L798.7,245.5 L797.2,241.8 L795.8,238.4 L794.4,235.4 L792.9,232.7 L791.5,230.3 L790.1,228.2 L788.6,226.5 L787.2,225.1 L785.8,223.9 L784.3,223.1 L782.9,222.7 L781.5,222.5 L780.0,222.7 L778.6,223.1 L777.1,223.9 L775.7,225.1 L774.3,226.5 L772.8,228.2 L771.4,230.3 L770.0,232.7 L768.5,235.4 L767.1,238.4 L765.7,241.8 L764.2,245.5 L762.8,249.4 L761.4,253.8 L759.9,258.4 L758.5,263.3 L757.1,268.6 L755.6,274.2 L754.2,280.1 L752.8,286.3 L751.3,292.8 L749.9,299.7 L748.4,306.8 L747.0,314.3 L745.6,322.2 L744.1,330.3 L742.7,338.7 L741.3,347.5 L739.8,356.6 L738.4,366.0" fill="none" stroke="#B8925A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="810.1,286.3 818.6,296.7 806.9,299.3" fill="#B8925A"/>
+<path d="M783.5,366.0 L784.9,356.6 L786.4,347.5 L787.8,338.7 L789.2,330.3 L790.7,322.2 L792.1,314.3 L793.5,306.8 L795.0,299.7 L796.4,292.8 L797.9,286.3 L799.3,280.1 L800.7,274.2 L802.2,268.6 L803.6,263.3 L805.0,258.4 L806.5,253.8 L807.9,249.4 L809.3,245.5 L810.8,241.8 L812.2,238.4 L813.6,235.4 L815.1,232.7 L816.5,230.3 L817.9,228.2 L819.4,226.5 L820.8,225.1 L822.2,223.9 L823.7,223.1 L825.1,222.7 L826.5,222.5 L828.0,222.7 L829.4,223.1 L830.9,223.9 L832.3,225.1 L833.7,226.5 L835.2,228.2 L836.6,230.3 L838.0,232.7 L839.5,235.4 L840.9,238.4 L842.3,241.8 L843.8,245.5 L845.2,249.4 L846.6,253.8 L848.1,258.4 L849.5,263.3 L850.9,268.6 L852.4,274.2 L853.8,280.1 L855.2,286.3 L856.7,292.8 L858.1,299.7 L859.6,306.8 L861.0,314.3 L862.4,322.2 L863.9,330.3 L865.3,338.7 L866.7,347.5 L868.2,356.6 L869.6,366.0" fill="none" stroke="#EBD3AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="797.9,286.3 801.1,299.3 789.4,296.7" fill="#EBD3AC"/>
+<path d="M772.5,368.0 C774.7,379.8 792.3,379.8 794.5,368.0" fill="none" stroke="#F2EFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M858.6,368.0 C860.8,379.8 878.4,379.8 880.6,368.0" fill="none" stroke="#F2EFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="862.763" cy="324.037" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="862.763" y="329.037" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">2</text>
+<circle cx="781.45" cy="222.5" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="781.45" y="227.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">3</text>
+<circle cx="783.5" cy="360.875" r="11" fill="#D8B584" stroke="#0A0A0B" stroke-width="2"/>
+<text x="783.5" y="365.875" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#0A0A0B" font-weight="500" text-anchor="middle">1</text>
+<text x="720" y="414" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">Throw once more</text>
+<text x="720" y="433.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">before you stop. Then</text>
+<text x="720" y="453.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#F2EFE9" font-weight="400">once more again.</text>
+<polyline points="720,496 888,496" fill="none" stroke="#34322F" stroke-width="1.5"/>
+<text x="720" y="516" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#D8B584" font-weight="500">It works when</text>
+<text x="720" y="535" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">Every throw is as high</text>
+<text x="720" y="553.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" font-weight="400">as the first.</text>
+</svg>

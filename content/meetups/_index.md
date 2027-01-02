@@ -5,10 +5,12 @@ weight: 20
 draft: false
 image: "img/mood/arc.webp"
 eyebrow: "Meetups"
-headline_2: "Regular, and by invitation."
+headline_2: "Know each other before you need each other."
 ---
 
-The meetups are where the people in this community get to know each other. They are
-exclusive and by invitation only, so there is no public calendar here.
+This is a new community. It is hard to recommend someone whose work you have never talked about. At the meetups,
+independent consultants talk about their work and find out who knows what.
 
-If you would like to know more, [write to Linda or book a short call](/join/).
+The meetups are exclusive and by invitation only, so there is no public calendar here.
+
+If you would like to know more, [book a short call with Linda](/join/).

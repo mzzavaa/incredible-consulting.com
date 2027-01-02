@@ -72,6 +72,4 @@ sometimes the discovery that the AI part was decoration.
 [Proof of concept](/engagements/proof-of-concept/) is the usual first commitment.
 [AWS and Bedrock](/platforms/aws-and-bedrock/) covers the platform depth.
 [AI governance](/services/ai-governance/) covers the documentation and risk work
-that regulated buyers need alongside it. See
-[Conversational GIS for Grid Analysis](/case-studies/geo-ai-platform/) for a
-delivered example.
+that regulated buyers need alongside it.

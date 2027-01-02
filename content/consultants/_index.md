@@ -9,7 +9,6 @@ headline_2: "Listed by name."
 aliases:
   - "/case-studies/"
   - "/case-studies/automation-hub/"
-  - "/case-studies/geo-ai-platform/"
   - "/case-studies/video-intelligence-pipeline/"
   - "/engagements/"
   - "/engagements/architecture-audit/"

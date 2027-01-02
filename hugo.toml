@@ -63,6 +63,10 @@ disableKinds = ['taxonomy', 'term']
   url = "/about/"
   weight = 10
 [[menus.main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 15
+[[menus.main]]
   name = "Meetups"
   url = "/meetups/"
   weight = 20
@@ -87,6 +91,16 @@ disableKinds = ['taxonomy', 'term']
   parent = "community"
   url = "/about/"
   weight = 11
+[[menus.footer]]
+  name = "Projects"
+  parent = "community"
+  url = "/projects/"
+  weight = 12
+[[menus.footer]]
+  name = "Workshops"
+  parent = "community"
+  url = "/workshops/"
+  weight = 15
 [[menus.footer]]
   name = "Meetups"
   parent = "community"

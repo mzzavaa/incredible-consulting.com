@@ -1,21 +1,6 @@
 # Delivered engagements. Outcome first, technology second.
 # Mirrors the front matter of content/case-studies/*.md for listing views.
 
-- slug: geo-ai-platform
-  title: "Conversational GIS for Grid Analysis"
-  subtitle: "Multi-agent spatial analysis in natural German"
-  client: "Geospatial software platform, energy and infrastructure"
-  industry: energy-and-utilities
-  engagement_type: "Workshop series and PoC development"
-  status: active
-  description: "Spatial analysis bottlenecked on a handful of GIS specialists, opened up to domain experts through a natural language interface over PostGIS."
-  technologies: [AWS Bedrock, AgentCore, CrewAI, LangGraph, PostGIS, MCP, Lambda, Python]
-  outcomes:
-    - Domain experts run spatial queries without SQL or a GIS client
-    - Custom MCP server exposes PostGIS operations safely to agents
-    - Query results traced back to source geometry to prevent invented answers
-  related_services: [ai-and-agents, data-platforms]
-
 - slug: automation-hub
   title: "Multi-Agent Automation Hub"
   subtitle: "One conversational entry point over five agent crews"

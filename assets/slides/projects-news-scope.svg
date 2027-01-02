@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560">
+<rect x="0" width="960" height="560" fill="#0A0A0B"/>
+<text x="56" y="50" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#B8925A" font-weight="500" letter-spacing="2.2">HOW THE SCOPE GOT SMALLER</text>
+<text x="56" y="92" font-family="Newsreader, Georgia, serif" font-size="36" fill="#F2EFE9" font-weight="400">From four ideas to one</text>
+<text x="56" y="158" font-family="Newsreader, Georgia, serif" font-size="22" fill="#F2EFE9" font-weight="400">Workshop 1</text>
+<text x="364" y="158" font-family="Newsreader, Georgia, serif" font-size="22" fill="#F2EFE9" font-weight="400">Three weeks in between</text>
+<text x="672" y="158" font-family="Newsreader, Georgia, serif" font-size="22" fill="#F2EFE9" font-weight="400">Workshop 2</text>
+<rect x="56" y="179" width="212" height="54" rx="4" fill="#1B1A19" stroke="#B8925A" stroke-width="1.2"/>
+<text x="162" y="211.95" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F2EFE9" text-anchor="middle" font-weight="500">Field reports</text>
+<rect x="56" y="251" width="212" height="54" rx="4" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<text x="162" y="283.95" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F2EFE9" text-anchor="middle" font-weight="500">Second kind of video</text>
+<rect x="56" y="323" width="212" height="54" rx="4" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<text x="162" y="355.95" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F2EFE9" text-anchor="middle" font-weight="500">Third kind of video</text>
+<rect x="56" y="395" width="212" height="54" rx="4" fill="#0A0A0B" stroke="#34322F" stroke-width="1.2"/>
+<text x="162" y="427.95" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#F2EFE9" text-anchor="middle" font-weight="500">Fourth kind of video</text>
+<rect x="355" y="185" width="250" height="74" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="480" y="209.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#F2EFE9" text-anchor="middle" font-weight="500">Reporters were asked</text>
+<text x="480" y="227.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">One said it would change their</text>
+<text x="480" y="245.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">work</text>
+<rect x="355" y="273" width="250" height="74" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="480" y="306.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#F2EFE9" text-anchor="middle" font-weight="500">The technology was checked</text>
+<text x="480" y="324.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">All four at once: none done well</text>
+<rect x="355" y="361" width="250" height="74" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="480" y="394.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#F2EFE9" text-anchor="middle" font-weight="500">Somebody said no to extras</text>
+<text x="480" y="412.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">No archive, no second source</text>
+<polyline points="268,206 318,206 318,310 355,310" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="355.0,310.0 346.0,314.5 346.0,305.5" fill="#B8925A"/>
+<polyline points="268,278 318,278" fill="none" stroke="#6B5638" stroke-width="1.5"/>
+<polyline points="268,350 318,350" fill="none" stroke="#6B5638" stroke-width="1.5"/>
+<polyline points="268,422 318,422" fill="none" stroke="#6B5638" stroke-width="1.5"/>
+<polyline points="318,206 318,422" fill="none" stroke="#6B5638" stroke-width="1.5"/>
+<polyline points="605,310 672,310" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="672.0,310.0 663.0,314.5 663.0,305.5" fill="#B8925A"/>
+<rect x="672" y="185" width="232" height="250" rx="4" fill="#1B1A19" stroke="#B8925A" stroke-width="1.2"/>
+<text x="692" y="220" font-family="Inter, Helvetica, Arial, sans-serif" font-size="19" fill="#F2EFE9" font-weight="500">Field reports</text>
+<polyline points="692,247 704,247" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<text x="714" y="252" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#EBD3AC" font-weight="400">Filmed on a</text>
+<text x="714" y="274.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#EBD3AC" font-weight="400">smartphone</text>
+<polyline points="692,299.8 704,299.8" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<text x="714" y="304.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#EBD3AC" font-weight="400">One user at a time</text>
+<polyline points="692,330.2 704,330.2" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<text x="714" y="335.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#EBD3AC" font-weight="400">Strong checks on the</text>
+<text x="714" y="357.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#EBD3AC" font-weight="400">result</text>
+<polyline points="692,383 704,383" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<text x="714" y="388" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#EBD3AC" font-weight="400">Tested with real</text>
+<text x="714" y="410.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#EBD3AC" font-weight="400">footage</text>
+<polyline points="56,474 904,474" fill="none" stroke="#34322F" stroke-width="1.5"/>
+<text x="56" y="506" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#A9A39A" font-weight="400">Workshop 3 was about how to run it responsibly, no longer about whether the idea was real.</text>
+</svg>

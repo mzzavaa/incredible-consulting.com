@@ -1,0 +1,71 @@
+{{- /* The theme's hero.html with one change: text_lang marks a heading that is not in English. */ -}}
+{{/*
+  hero.html  ·  SIGNATURE. The two-line gold headline.
+  Line one warm off-white, line two gold, often italic.
+
+  When "image" is empty the CSS-only atmosphere renders instead: near-black,
+  one off-centre radial gold glow, fine grain. That fallback is designed to
+  launch with, not to be replaced in a hurry.
+
+  Consumed by: home, section-hub, capability-detail, brand-router.
+
+  {{ partial "hero.html" (dict
+       "eyebrow" .Params.hero.eyebrow
+       "line1"   .Params.hero.line_1
+       "line2"   .Params.hero.line_2
+       "italic"  .Params.hero.line_2_italic
+       "lede"    .Params.hero.lede
+       "image"   .Params.hero.image
+       "ctx"     .) }}
+*/}}
+{{- $ctx := .ctx -}}
+{{- $site := hugo.Data.site -}}
+{{- $img := "" -}}
+{{- with .image }}{{ $img = resources.Get . }}{{ end -}}
+
+<section class="hero{{ if not $img }} hero--atmos{{ end }}">
+  {{ with $img }}
+  {{/* Never upscale. Enlarging a master past its own width costs bytes and
+       adds blur, and every image in the mood library is 1376 wide. Quality is
+       high because the whole set is dark with fine gold detail, which is where
+       a low-quality encoder shows banding first. */}}
+  {{- $sm := .Resize (printf "%dx webp q82" (int (math.Min 900 .Width))) -}}
+  {{- $lg := .Resize (printf "%dx webp q86" (int (math.Min 1920 .Width))) -}}
+  {{/* Descriptors come from the rendered widths, never from the widths we asked
+       for. They differ whenever a master is narrower than the target, and a
+       srcset that overstates a width makes the browser pick the wrong file. A
+       master under 900px wide produces one candidate, not two identical ones. */}}
+  <div class="hero__media">
+    <img src="{{ $lg.RelPermalink }}"
+         srcset="{{ if lt $sm.Width $lg.Width }}{{ $sm.RelPermalink }} {{ $sm.Width }}w, {{ end }}{{ $lg.RelPermalink }} {{ $lg.Width }}w"
+         sizes="100vw" width="{{ $lg.Width }}" height="{{ $lg.Height }}"
+         alt="" fetchpriority="high" decoding="async">
+  </div>
+  {{ end }}
+
+  <div class="container hero__inner">
+    <div class="hero__body">
+      {{ with $.eyebrow }}<span class="eyebrow">{{ . }}</span>{{ end }}
+      <h1 class="hero__title"{{ with .ctx.Params.text_lang }} lang="{{ . }}"{{ end }}>
+        {{ $.line1 }}
+        <span class="display__line-2{{ if $.italic }} display__line-2--italic{{ end }}">{{ $.line2 }}</span>
+      </h1>
+      {{ with $.lede }}<p class="lede hero__lede">{{ . }}</p>{{ end }}
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="{{ $site.booking_url }}" rel="external">
+          {{ $site.primary_cta }}
+          {{ partial "icon.html" (dict "name" "arrow-right" "class" "btn__arrow") }}
+        </a>
+        {{/* Secondary control, per site, from data/site.yaml. The page that
+             answers "why we exist" is /method/ on consulting, /about/ on the
+             group site, and absent on the signpost domain, so the target is
+             not hardcoded here. A site that sets no secondary_cta_url renders
+             the primary button alone rather than a link to a page it does not
+             have. */}}
+        {{ with $site.secondary_cta_url }}
+        <a class="btn btn--text" href="{{ . }}">{{ $site.secondary_cta | default "Why we exist" }}</a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>

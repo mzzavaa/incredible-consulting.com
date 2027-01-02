@@ -5,6 +5,42 @@
      "ctx" . "eyebrow" $h.eyebrow "line1" $h.line_1 "line2" $h.line_2
      "italic" $h.line_2_italic "lede" $h.lede "image" $h.image) }}
 
+{{/* 0. Who started it. A named face before the closing ask.
+      Renders only while `founder` exists in content/_index.md. */}}
+{{ with .Params.founder }}
+<section class="section section--raised section--ruled">
+  <div class="container">
+    <div class="split">
+      <div>
+        {{ partial "image-slot.html" (dict
+             "src"   .image
+             "ratio" (.image_ratio | default "hero")
+             "alt"   .image_alt
+             "note"  "Documentary photograph of the founder") }}
+        {{ with .image_credit }}<p class="caption" style="margin-top:.75rem">{{ . }}</p>{{ end }}
+      </div>
+      <div>
+        {{ with .eyebrow }}<span class="eyebrow">{{ . }}</span>{{ end }}
+        <h2>{{ .line_1 }}
+          <span class="display__line-2 display__line-2--italic">{{ .line_2 }}</span>
+        </h2>
+        <p class="lede" style="margin-top:1.5rem">{{ .text }}</p>
+        {{ with .facts }}
+        <ul class="facts">
+          {{ range . }}<li><strong>{{ .what }}</strong> {{ .more }}{{ with .url }} <a href="{{ . }}" rel="external">See more</a>{{ end }}</li>{{ end }}
+        </ul>
+        {{ end }}
+        <p class="meta">{{ .name }} &middot; {{ .role }}</p>
+        {{ with .link_url }}
+        <a class="btn btn--text" href="{{ . }}">{{ $.Params.founder.link_text }}
+          {{ partial "icon.html" (dict "name" "arrow-right" "class" "btn__arrow") }}</a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
 {{/* 1. What this is. */}}
 <section class="section">
   <div class="container">
@@ -58,37 +94,6 @@
   </div>
 </section>
 
-{{/* 3. Who started it. A named face before the closing ask.
-      Renders only while `founder` exists in content/_index.md. */}}
-{{ with .Params.founder }}
-<section class="section section--raised section--ruled">
-  <div class="container">
-    <div class="split">
-      <div>
-        {{ partial "image-slot.html" (dict
-             "src"   .image
-             "ratio" (.image_ratio | default "hero")
-             "alt"   .image_alt
-             "note"  "Documentary photograph of the founder") }}
-        {{ with .image_credit }}<p class="caption" style="margin-top:.75rem">{{ . }}</p>{{ end }}
-      </div>
-      <div>
-        {{ with .eyebrow }}<span class="eyebrow">{{ . }}</span>{{ end }}
-        <h2>{{ .line_1 }}
-          <span class="display__line-2 display__line-2--italic">{{ .line_2 }}</span>
-        </h2>
-        <p class="lede" style="margin-top:1.5rem">{{ .text }}</p>
-        <p class="meta">{{ .name }} &middot; {{ .role }}</p>
-        {{ with .link_url }}
-        <a class="btn btn--text" href="{{ . }}">{{ $.Params.founder.link_text }}
-          {{ partial "icon.html" (dict "name" "arrow-right" "class" "btn__arrow") }}</a>
-        {{ end }}
-      </div>
-    </div>
-  </div>
-</section>
-{{ end }}
-
 {{/* 3b. The network, as facts with a source. */}}
 {{ with .Params.network }}
 <section class="section" id="network">
@@ -103,6 +108,7 @@
       <div class="prose">
         {{ range .paragraphs }}<p>{{ . }}</p>{{ end }}
         <p><a href="{{ .link_url }}" rel="external">{{ .link_text }}</a></p>
+        {{ with .link2_url }}<p><a href="{{ . }}" rel="external">{{ $.Params.network.link2_text }}</a></p>{{ end }}
       </div>
     </div>
     <div style="margin-top:3rem">{{ partial "stat-band.html" (dict "items" .stats "show_source" false) }}</div>
@@ -142,5 +148,5 @@
 {{ partial "cta-band.html" (dict "ctx" .
      "line1" "Curious?"
      "line2" "So are we."
-     "aside" "Write to Linda or book a short call if you want to know more.") }}
+     "aside" "Book a short call with Linda if you want to know more.") }}
 {{ end }}

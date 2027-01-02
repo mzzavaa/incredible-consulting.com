@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660">
+<rect x="0" width="960" height="660" fill="#0A0A0B"/>
+<text x="56" y="50" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#B8925A" font-weight="500" letter-spacing="2.2">WHAT STAYED THE SAME</text>
+<text x="56" y="92" font-family="Newsreader, Georgia, serif" font-size="36" fill="#F2EFE9" font-weight="400">One pipeline, four customers</text>
+<rect x="56" y="170" width="120" height="84" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="116" y="208.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Amazon S3</text>
+<text x="116" y="226.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">upload starts it</text>
+<rect x="201" y="164" width="150" height="96" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="276" y="199.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">MediaConvert</text>
+<text x="276" y="217.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">smaller copy,</text>
+<text x="276" y="235.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">sound, frames</text>
+<rect x="381" y="125" width="150" height="70" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="456" y="156.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Transcribe</text>
+<text x="456" y="174.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">what is said</text>
+<rect x="381" y="229" width="150" height="70" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="456" y="260.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Rekognition</text>
+<text x="456" y="278.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">what is shown</text>
+<rect x="560" y="164" width="160" height="96" rx="4" fill="#1B1A19" stroke="#B8925A" stroke-width="1.2"/>
+<text x="640" y="199.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">Bedrock</text>
+<text x="640" y="217.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">summary, metadata,</text>
+<text x="640" y="235.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">rules</text>
+<rect x="748" y="170" width="156" height="84" rx="4" fill="#111112" stroke="#6B5638" stroke-width="1.2"/>
+<text x="826" y="208.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#F2EFE9" text-anchor="middle" font-weight="500">MediaConvert</text>
+<text x="826" y="226.25" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#A9A39A" text-anchor="middle" font-weight="400">the finished videos</text>
+<polyline points="176,212 201,212" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="201.0,212.0 192.0,216.5 192.0,207.5" fill="#B8925A"/>
+<polyline points="351,212 366,212 366,160 381,160" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="381.0,160.0 372.0,164.5 372.0,155.5" fill="#B8925A"/>
+<polyline points="531,160 545,160 545,212 560,212" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="560.0,212.0 551.0,216.5 551.0,207.5" fill="#B8925A"/>
+<polyline points="351,212 366,212 366,264 381,264" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="381.0,264.0 372.0,268.5 372.0,259.5" fill="#B8925A"/>
+<polyline points="531,264 545,264 545,212 560,212" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="560.0,212.0 551.0,216.5 551.0,207.5" fill="#B8925A"/>
+<polyline points="720,212 748,212" fill="none" stroke="#B8925A" stroke-width="1.5"/>
+<polygon points="748.0,212.0 739.0,216.5 739.0,207.5" fill="#B8925A"/>
+<rect x="56" y="322" width="848" height="42" rx="4" fill="#0A0A0B" stroke="#6B5638" stroke-width="1.2"/>
+<text x="480" y="349" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#D8B584" text-anchor="middle" font-weight="400">AWS Step Functions runs the steps in order and shows where one failed</text>
+<text x="56" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#B8925A" font-weight="500" letter-spacing="2.2">WHAT CHANGED</text>
+<rect x="56" y="432" width="197" height="156" rx="4" fill="#111112" stroke="#34322F" stroke-width="1.2"/>
+<rect x="56" y="432" width="197" height="3" rx="0" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="74" y="472" font-family="Newsreader, Georgia, serif" font-size="22" fill="#F2EFE9" font-weight="400">News</text>
+<text x="74" y="504" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">Journalistic checks,</text>
+<text x="74" y="526.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">and who is</text>
+<text x="74" y="548.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">responsible for what</text>
+<rect x="273" y="432" width="197" height="156" rx="4" fill="#111112" stroke="#34322F" stroke-width="1.2"/>
+<rect x="273" y="432" width="197" height="3" rx="0" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="291" y="472" font-family="Newsreader, Georgia, serif" font-size="22" fill="#F2EFE9" font-weight="400">Races</text>
+<text x="291" y="504" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">Several cameras at</text>
+<text x="291" y="526.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">once, and minutes to</text>
+<text x="291" y="548.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">deliver</text>
+<rect x="490" y="432" width="197" height="156" rx="4" fill="#111112" stroke="#34322F" stroke-width="1.2"/>
+<rect x="490" y="432" width="197" height="3" rx="0" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="508" y="472" font-family="Newsreader, Georgia, serif" font-size="22" fill="#F2EFE9" font-weight="400">Broadcasting</text>
+<text x="508" y="504" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">A quality threshold,</text>
+<text x="508" y="526.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">and workflows that</text>
+<text x="508" y="548.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">already exist</text>
+<rect x="707" y="432" width="197" height="156" rx="4" fill="#111112" stroke="#34322F" stroke-width="1.2"/>
+<rect x="707" y="432" width="197" height="3" rx="0" fill="#B8925A" stroke="#B8925A" stroke-width="1.2"/>
+<text x="725" y="472" font-family="Newsreader, Georgia, serif" font-size="22" fill="#F2EFE9" font-weight="400">Event videos</text>
+<text x="725" y="504" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">Templates for the</text>
+<text x="725" y="526.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">cut, formats for</text>
+<text x="725" y="548.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#A9A39A" font-weight="400">social media</text>
+</svg>
